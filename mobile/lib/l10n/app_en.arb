@@ -1,0 +1,43 @@
+{
+  "@@locale": "en",
+  "appTitle": "CareBeacon",
+  "@appTitle": {
+    "description": "Application display name"
+  },
+  "tagline": "Calm, clear wearable health monitoring for you and your family caregiver.",
+  "@tagline": {
+    "description": "Splash welcome tagline"
+  },
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Bottom navigation label for Home dashboard"
+  },
+  "navTrends": "Trends",
+  "@navTrends": {
+    "description": "Bottom navigation label for Trends analytics"
+  },
+  "navAiCarer": "AI Carer",
+  "@navAiCarer": {
+    "description": "Bottom navigation label for AI Virtual Caregiver"
+  },
+  "navAlerts": "Alerts",
+  "@navAlerts": {
+    "description": "Bottom navigation label for Alerts & Family Sharing"
+  },
+  "nonMdaWarningTitle": "Consumer Watch Notice (Non-MDA)",
+  "@nonMdaWarningTitle": {
+    "description": "Mandatory Malaysia MDA hardware disclaimer title"
+  },
+  "nonMdaWarningBody": "Consumer smartwatches are NOT certified by Malaysia''s Medical Device Authority (MDA / KKM via SIRIM)—unlike clinical arm-cuff BP monitors. Readings are approximate and may vary by brand, motion, skin perfusion, SpO2 sensor limits, or low watch battery.",
+  "@nonMdaWarningBody": {
+    "description": "Mandatory Malaysia MDA hardware disclaimer body"
+  },
+  "nonDiagnosticAiTitle": "Wellness AI Notice (Non-Diagnostic)",
+  "@nonDiagnosticAiTitle": {
+    "description": "Mandatory non-diagnostic AI disclaimer title"
+  },
+  "nonDiagnosticAiBody": "CareBeacon supports health awareness only. Do not rely blindly on AI-generated outputs; CareBeacon never diagnoses medical conditions, prescribes medication, adjusts dosages, or replaces a licensed doctor. Dial 999 for medical emergencies.",
+  "@nonDiagnosticAiBody": {
+    "description": "Mandatory non-diagnostic AI disclaimer body"
+  }
+}
